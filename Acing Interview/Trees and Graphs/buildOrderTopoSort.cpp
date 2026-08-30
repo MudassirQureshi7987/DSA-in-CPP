@@ -15,6 +15,7 @@ void topoSort(int node,unordered_map<int,bool> &visited,stack<int> &s,unordered_
     }
     s.push(node);
 }
+
 vector<int> topologicalSort(vector<vector<int>> &edges, int v, int e)  {
     unordered_map<int,list<int> > adj;
     for(int i = 0;i < edges.size();i++)

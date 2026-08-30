@@ -18,6 +18,7 @@ class node
     }
 };
 
+// “This function builds a binary tree using preorder traversal, where -1 represents a NULL node.”
 node* buildTree(node* root)
 {
     cout<<"Enter the data: "<<endl;
@@ -197,7 +198,7 @@ void buildFromLevelOrder(node* &root)
         int leftdata;
         cin>>leftdata;
 
-        if(leftdata != NULL)
+        if(leftdata != -1)
         {
             temp->left = new node(leftdata);
             q.push(temp->left);
@@ -210,6 +211,7 @@ void buildFromLevelOrder(node* &root)
         if(rightdata != -1)
         {
             temp->right = new node(rightdata);
+            q.push(temp->right);
         }
     }
 }
