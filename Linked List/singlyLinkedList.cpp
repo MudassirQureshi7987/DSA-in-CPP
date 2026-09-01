@@ -411,7 +411,7 @@ int main()
    print(head);
 
    cout<<"Head "<<head->data<<endl;
-   cout<<"Tail "<<tail->data<<endl;
+   cout<<"Tail "<<tail->data<<end1;
 }
 
 
