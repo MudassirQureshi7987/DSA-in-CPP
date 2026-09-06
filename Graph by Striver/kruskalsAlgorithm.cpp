@@ -51,6 +51,7 @@ class DisjointSet
                 parent[ulp_v] = ulp_u;
                 rank[ulp_u]++;
             }
+
         }
 
         void unionBySize(int u,int v)
